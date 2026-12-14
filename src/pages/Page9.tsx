@@ -6,7 +6,7 @@ import {playVoice} from '../utils/voice';
 
 export type Page9Phase = 'idle' | 'typing' | 'text_done' | 'password_prompt';
 
-export const PAGE9_TARGET_PASSWORD = '是谁生日';
+export const PAGE9_TARGET_PASSWORD = '茅茅生日';
 
 export const PAGE9_SPEAKER = '小鼻屎恶魔：';
 const PAGE9_SPOKEN_DIALOGUE = [
