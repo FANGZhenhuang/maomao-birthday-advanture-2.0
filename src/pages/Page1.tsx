@@ -32,7 +32,7 @@ export function Page1({direction}: Page1Props) {
           }}
           className="mt-6 text-[25px] font-normal tracking-[0.06em] text-[#FF2A92]"
         >
-          请打开声音
+          请等待音乐
         </motion.p>
       </div>
     </motion.section>
