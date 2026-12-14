@@ -1,0 +1,6 @@
+{
+  "name": "生日寻宝小游戏",
+  "description": "给女朋友准备的 10 页生日礼物寻宝互动小游戏",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

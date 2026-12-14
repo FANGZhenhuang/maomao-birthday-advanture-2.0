@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Fusion Pixel";
+  src: url("@fontpkg/fusion-pixel/fusion-pixel.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  html,
+  body,
+  #root,
+  button,
+  input,
+  textarea {
+    font-family:
+      "HYPixel11pxU-2",
+      "汉仪像素 11px",
+      "汉仪像素11px",
+      "Fusion Pixel",
+      monospace;
+  }
+
+  html,
+  body,
+  #root {
+    min-height: 100dvh;
+    background-color: #ffffff;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior: none;
+    overscroll-behavior-x: none;
+  }
+}
