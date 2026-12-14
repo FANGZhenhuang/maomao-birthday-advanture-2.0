@@ -264,22 +264,25 @@ export function Page10({direction}: Page10Props) {
             duration: HOP_DURATION_MS / 1000,
             ease: [0.22, 1, 0.36, 1],
           }}
-          className="pointer-events-none absolute bottom-3 left-0 z-20 will-change-transform"
+          className="pointer-events-none absolute bottom-3 left-0 z-20 will-change-transform backface-hidden"
         >
           <motion.img
-            key={`dog-hop-${dogState.hopKey}`}
             src="/assets/aistudio/happy-dog_62ea6ecc.png"
             alt="开心的小狗鱼"
             referrerPolicy="no-referrer"
             draggable={false}
             initial={false}
             animate={dogState.isHopping ? {y: [0, -28, 0]} : {y: 0}}
-            transition={{
-              duration: HOP_DURATION_MS / 1000,
-              times: [0, 0.45, 1],
-              ease: 'easeInOut',
-            }}
-            className="block h-auto w-[114px] object-contain"
+            transition={
+              dogState.isHopping
+                ? {
+                    duration: HOP_DURATION_MS / 1000,
+                    times: [0, 0.45, 1],
+                    ease: 'easeInOut',
+                  }
+                : {duration: 0.06}
+            }
+            className="block h-auto w-[114px] object-contain will-change-transform backface-hidden"
           />
         </motion.div>
 
@@ -291,22 +294,25 @@ export function Page10({direction}: Page10Props) {
             duration: HOP_DURATION_MS / 1000,
             ease: [0.22, 1, 0.36, 1],
           }}
-          className="pointer-events-none absolute bottom-3 left-0 z-20 will-change-transform"
+          className="pointer-events-none absolute bottom-3 left-0 z-20 will-change-transform backface-hidden"
         >
           <motion.img
-            key={`monkey-hop-${monkeyState.hopKey}`}
             src="/assets/aistudio/happy-monkey_3049413e.png"
             alt="开心的小猴果"
             referrerPolicy="no-referrer"
             draggable={false}
             initial={false}
             animate={monkeyState.isHopping ? {y: [0, -28, 0]} : {y: 0}}
-            transition={{
-              duration: HOP_DURATION_MS / 1000,
-              times: [0, 0.45, 1],
-              ease: 'easeInOut',
-            }}
-            className="block h-auto w-[114px] object-contain"
+            transition={
+              monkeyState.isHopping
+                ? {
+                    duration: HOP_DURATION_MS / 1000,
+                    times: [0, 0.45, 1],
+                    ease: 'easeInOut',
+                  }
+                : {duration: 0.06}
+            }
+            className="block h-auto w-[114px] object-contain will-change-transform backface-hidden"
           />
         </motion.div>
       </div>
